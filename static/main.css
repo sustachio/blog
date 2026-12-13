@@ -29,6 +29,10 @@ code {
     max-width: calc(100vw - 9.5rem);
 }
 
+.w {
+	border: none;
+}
+
 .comment {
     margin: 1rem 0;
     white-space: pre-line;
